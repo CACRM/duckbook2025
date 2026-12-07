@@ -1,0 +1,1684 @@
+/* ========== Text Styles ========== */
+hr { color: #000000}
+.main-content, .main-content table span.rvts0 /* Normal text */
+{
+ font-size: 10pt;
+ font-family: 'Arial', 'Helvetica', sans-serif;
+ font-style: normal;
+ font-weight: normal;
+ color: #000000;
+ text-decoration: none;
+}
+span.rvts1 /* Heading */
+{
+ font-weight: bold;
+ color: #0000ff;
+}
+span.rvts2 /* Subheading */
+{
+ font-weight: bold;
+ color: #000080;
+}
+span.rvts3 /* Keywords */
+{
+ font-style: italic;
+ color: #800000;
+}
+a.rvts4, span.rvts4 /* Jump 1 */
+{
+ color: #008000;
+ text-decoration: underline;
+}
+a.rvts5, span.rvts5 /* Jump 2 */
+{
+ color: #008000;
+ text-decoration: underline;
+}
+span.rvts6
+{
+}
+span.rvts7
+{
+ font-weight: bold;
+ color: #0000ff;
+}
+span.rvts8
+{
+ font-weight: bold;
+ color: #000080;
+}
+span.rvts9
+{
+ font-style: italic;
+ color: #800000;
+}
+a.rvts10, span.rvts10
+{
+ color: #008000;
+ text-decoration: underline;
+}
+span.rvts11
+{
+ font-weight: bold;
+}
+span.rvts12 /* Font Style */
+{
+ font-family: 'Tahoma', 'Geneva', sans-serif;
+ font-style: italic;
+ color: #c0c0c0;
+}
+a.rvts13, span.rvts13 /* Font Style */
+{
+ font-family: 'Tahoma', 'Geneva', sans-serif;
+ font-style: italic;
+ color: #6666ff;
+ text-decoration: underline;
+}
+span.rvts14
+{
+ font-size: 12pt;
+ font-style: italic;
+ font-weight: bold;
+ color: #000000;
+}
+span.rvts15
+{
+ color: #212121;
+}
+span.rvts16
+{
+ color: #000000;
+}
+span.rvts17
+{
+ font-size: 11pt;
+ font-style: italic;
+ font-weight: bold;
+ color: #000000;
+}
+span.rvts18
+{
+ font-style: italic;
+ font-weight: bold;
+ color: #000000;
+}
+span.rvts19
+{
+ font-size: 12pt;
+ font-style: italic;
+ font-weight: bold;
+ color: #212121;
+}
+a.rvts20, span.rvts20
+{
+ font-weight: bold;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts21
+{
+ font-weight: bold;
+ color: #000000;
+}
+span.rvts22
+{
+ font-weight: bold;
+ text-decoration: underline;
+}
+span.rvts23
+{
+ font-style: italic;
+}
+span.rvts24
+{
+ font-size: 12pt;
+ font-style: italic;
+ font-weight: bold;
+}
+span.rvts25
+{
+}
+span.rvts26
+{
+ font-size: 16pt;
+ font-weight: bold;
+}
+span.rvts27
+{
+ font-size: 13pt;
+ font-weight: bold;
+ text-transform: uppercase;
+}
+span.rvts28
+{
+ font-size: 16pt;
+ font-weight: bold;
+}
+span.rvts29
+{
+ font-size: 11pt;
+}
+a.rvts30, span.rvts30
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts31
+{
+ font-size: 11pt;
+ font-weight: bold;
+}
+span.rvts32
+{
+}
+span.rvts33
+{
+ font-weight: bold;
+}
+span.rvts34
+{
+ font-size: 11pt;
+ font-weight: bold;
+}
+span.rvts35
+{
+ font-style: italic;
+ font-weight: bold;
+}
+a.rvts36, span.rvts36
+{
+ font-size: 11pt;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts37
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #0000ff;
+}
+span.rvts38
+{
+}
+span.rvts39
+{
+ font-size: 11pt;
+ font-weight: bold;
+}
+span.rvts40
+{
+ font-size: 11pt;
+}
+span.rvts41
+{
+ font-size: 11pt;
+}
+span.rvts42
+{
+ font-size: 11pt;
+ font-style: italic;
+ font-weight: bold;
+ background-color: #cdffcd;
+}
+span.rvts43
+{
+ font-size: 11pt;
+ font-style: italic;
+ font-weight: bold;
+}
+span.rvts44
+{
+ font-size: 11pt;
+ font-style: italic;
+}
+a.rvts45, span.rvts45
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #0000ff;
+ text-decoration: underline;
+}
+a.rvts46, span.rvts46
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #0000ff;
+ text-decoration: none;
+}
+span.rvts47
+{
+ font-size: 12pt;
+ font-style: italic;
+ font-weight: bold;
+ background-color: #cdffcd;
+}
+a.rvts48, span.rvts48
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #0f2640;
+ text-decoration: none;
+}
+span.rvts49
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #ee0000;
+}
+span.rvts50
+{
+ font-size: 11pt;
+ color: #ee0000;
+}
+span.rvts51
+{
+ font-size: 11pt;
+ font-style: italic;
+ font-weight: bold;
+ background-color: #cdffcd;
+}
+span.rvts52
+{
+ font-size: 11pt;
+ color: #0000ff;
+}
+span.rvts53
+{
+ font-size: 11pt;
+ text-decoration: underline;
+}
+span.rvts54
+{
+ font-size: 11pt;
+ font-weight: bold;
+ text-decoration: underline;
+}
+span.rvts55
+{
+ font-size: 11pt;
+}
+span.rvts56
+{
+ font-size: 11pt;
+ font-style: italic;
+ text-decoration: underline;
+}
+a.rvts57, span.rvts57
+{
+ font-size: 11pt;
+ text-decoration: none;
+}
+span.rvts58
+{
+ font-size: 14pt;
+ font-style: italic;
+ font-weight: bold;
+}
+span.rvts59
+{
+ font-size: 11pt;
+ color: #000000;
+}
+span.rvts60
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #ffffff;
+ background-color: #00b050;
+}
+a.rvts61, span.rvts61
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts62
+{
+ font-size: 11pt;
+ font-style: italic;
+}
+span.rvts63
+{
+ font-size: 11pt;
+ font-style: italic;
+ font-weight: bold;
+}
+span.rvts64
+{
+ font-size: 11pt;
+ font-weight: bold;
+}
+span.rvts65
+{
+ font-size: 11pt;
+ font-family: 'Arial Unicode MS', 'Arial', 'Helvetica', sans-serif;
+ font-weight: bold;
+}
+span.rvts66
+{
+ font-size: 11pt;
+}
+span.rvts67
+{
+ font-weight: bold;
+ text-decoration: underline;
+}
+span.rvts68
+{
+ font-size: 11pt;
+ background-color: #ffff00;
+}
+span.rvts69
+{
+ font-size: 11pt;
+ color: #ff0000;
+}
+a.rvts70, span.rvts70
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #17385f;
+ text-decoration: none;
+}
+span.rvts71
+{
+ font-style: italic;
+ font-weight: bold;
+}
+span.rvts72
+{
+ font-style: italic;
+}
+a.rvts73, span.rvts73
+{
+ font-size: 11pt;
+ font-weight: bold;
+ text-decoration: none;
+}
+span.rvts74
+{
+ font-size: 11pt;
+ font-style: italic;
+ background-color: #cdffcd;
+}
+span.rvts75
+{
+ font-size: 11pt;
+ background-color: #cdffcd;
+}
+a.rvts76, span.rvts76
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #254162;
+ text-decoration: none;
+}
+span.rvts77
+{
+ font-size: 12pt;
+ font-style: italic;
+ font-weight: bold;
+ color: #ee0000;
+}
+span.rvts78
+{
+ font-size: 11pt;
+ background-color: #00ffff;
+}
+span.rvts79
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #c00000;
+}
+span.rvts80
+{
+ font-size: 11pt;
+ font-style: italic;
+ font-weight: bold;
+}
+span.rvts81
+{
+ font-size: 11pt;
+ font-style: italic;
+}
+span.rvts82
+{
+ font-size: 11pt;
+ color: #000000;
+}
+span.rvts83
+{
+ font-size: 12pt;
+ font-style: italic;
+ font-weight: bold;
+ color: #c00000;
+}
+a.rvts84, span.rvts84
+{
+ font-weight: bold;
+ color: #254162;
+ text-decoration: none;
+}
+span.rvts85
+{
+ text-decoration: underline;
+}
+a.rvts86, span.rvts86
+{
+ font-weight: bold;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts87
+{
+ background-color: #00ffff;
+}
+span.rvts88
+{
+ font-style: italic;
+ text-decoration: underline;
+}
+span.rvts89
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #ee0000;
+}
+span.rvts90
+{
+ font-size: 11pt;
+ color: #ee0000;
+}
+span.rvts91
+{
+ font-size: 11pt;
+ font-weight: bold;
+ text-decoration: underline;
+}
+span.rvts92
+{
+ font-size: 11pt;
+ color: #0000ff;
+}
+span.rvts93
+{
+ font-size: 7pt;
+ vertical-align: super;
+}
+a.rvts94, span.rvts94
+{
+ font-weight: bold;
+ color: #0000ff;
+ text-decoration: none;
+}
+span.rvts95
+{
+ font-weight: bold;
+ color: #0000ff;
+}
+span.rvts96
+{
+ text-decoration: underline;
+}
+a.rvts97, span.rvts97
+{
+ font-weight: bold;
+ color: #0000ff;
+ text-decoration: none;
+}
+span.rvts98
+{
+ font-style: italic;
+ font-weight: bold;
+ background-color: #cdffcd;
+}
+a.rvts99, span.rvts99
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #3366ff;
+ text-decoration: none;
+}
+a.rvts100, span.rvts100
+{
+ text-decoration: none;
+}
+span.rvts101
+{
+ font-style: italic;
+ font-weight: bold;
+ background-color: #cdffcd;
+}
+span.rvts102
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #0f2640;
+}
+span.rvts103
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #254162;
+}
+span.rvts104
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #000000;
+}
+span.rvts105
+{
+ font-family: 'Times';
+}
+span.rvts106
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts107
+{
+ font-size: 11pt;
+ font-style: italic;
+ font-weight: bold;
+ text-decoration: underline;
+}
+a.rvts108, span.rvts108
+{
+ font-size: 11pt;
+ color: #0000ff;
+ text-decoration: none;
+}
+span.rvts109
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #0000ff;
+}
+a.rvts110, span.rvts110
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #1f497d;
+ text-decoration: none;
+}
+span.rvts111
+{
+ font-size: 11pt;
+ font-family: 'Calibri';
+ font-weight: bold;
+}
+span.rvts112
+{
+ color: #c00000;
+}
+span.rvts113
+{
+ font-size: 11pt;
+ color: #c00000;
+}
+span.rvts114
+{
+ font-size: 9pt;
+ font-family: 'Calibri';
+}
+span.rvts115
+{
+ font-size: 11pt;
+ font-style: italic;
+ font-weight: bold;
+}
+span.rvts116
+{
+ font-size: 8pt;
+}
+a.rvts117, span.rvts117
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #0000ff;
+ text-decoration: none;
+}
+span.rvts118
+{
+ font-size: 11pt;
+ text-decoration: underline;
+}
+a.rvts119, span.rvts119
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts120
+{
+ font-size: 8pt;
+ font-weight: bold;
+}
+span.rvts121
+{
+ font-size: 11pt;
+ font-style: italic;
+ font-weight: bold;
+ background-color: #cdffcd;
+}
+span.rvts122
+{
+ font-size: 11pt;
+ text-decoration: underline;
+}
+span.rvts123
+{
+ font-size: 11pt;
+ font-style: italic;
+}
+span.rvts124
+{
+ font-size: 10.5pt;
+ font-family: '_[5µò';
+ color: #0563c2;
+}
+a.rvts125, span.rvts125
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #0000ff;
+ text-decoration: none;
+}
+span.rvts126
+{
+ font-size: 11pt;
+ font-style: italic;
+ color: #0000ff;
+}
+span.rvts127
+{
+ font-size: 11pt;
+ font-style: italic;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts128
+{
+ font-size: 11pt;
+ font-style: italic;
+ font-weight: bold;
+ color: #0000ff;
+}
+a.rvts129, span.rvts129
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #0000ff;
+ text-decoration: underline;
+}
+a.rvts130, span.rvts130
+{
+ font-size: 11pt;
+ text-decoration: none;
+}
+a.rvts131, span.rvts131
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #0000ff;
+ text-decoration: none;
+}
+span.rvts132
+{
+ font-size: 11pt;
+ color: #0000ff;
+}
+span.rvts133
+{
+ font-size: 11pt;
+ font-style: italic;
+ font-weight: bold;
+ background-color: #cdffcd;
+}
+a.rvts134, span.rvts134
+{
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts135
+{
+ font-size: 11pt;
+ text-decoration: underline;
+}
+a.rvts136, span.rvts136
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #002060;
+ text-decoration: none;
+}
+a.rvts137, span.rvts137
+{
+ font-weight: bold;
+ color: #0f2640;
+ text-decoration: none;
+}
+span.rvts138
+{
+ color: #000000;
+}
+span.rvts139
+{
+ font-style: italic;
+ color: #000000;
+}
+span.rvts140
+{
+ color: #0000ff;
+}
+span.rvts141
+{
+ font-size: 12pt;
+}
+span.rvts142
+{
+ font-size: 8pt;
+ font-weight: bold;
+}
+span.rvts143
+{
+ font-size: 12pt;
+ font-style: italic;
+}
+span.rvts144
+{
+ font-size: 11pt;
+ color: #000000;
+ text-decoration: underline;
+}
+span.rvts145
+{
+ font-size: 11pt;
+ background-color: #ffffff;
+}
+span.rvts146
+{
+ font-size: 11pt;
+ font-style: italic;
+ background-color: #ffffff;
+}
+span.rvts147
+{
+ font-size: 11pt;
+ font-style: italic;
+ font-weight: bold;
+ background-color: #ffffff;
+}
+span.rvts148
+{
+ font-size: 11pt;
+ background-color: #ffffff;
+}
+span.rvts149
+{
+ font-size: 11pt;
+ font-style: italic;
+ font-weight: bold;
+ background-color: #ffffff;
+}
+span.rvts150
+{
+ font-size: 11pt;
+ font-weight: bold;
+ background-color: #ffffff;
+}
+span.rvts151
+{
+ font-size: 11pt;
+ font-weight: bold;
+ background-color: #ffffff;
+ text-decoration: underline;
+}
+span.rvts152
+{
+ font-size: 11pt;
+ color: #0000ff;
+}
+span.rvts153
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #0000ff;
+}
+span.rvts154
+{
+ font-size: 7pt;
+ vertical-align: super;
+}
+span.rvts155
+{
+ font-size: 7pt;
+ background-color: #ffffff;
+ vertical-align: super;
+}
+span.rvts156
+{
+ font-size: 8pt;
+}
+span.rvts157
+{
+ font-size: 11pt;
+ font-family: 'Lucida Grande';
+ color: #000000;
+}
+span.rvts158
+{
+ font-size: 13pt;
+ font-weight: bold;
+}
+span.rvts159
+{
+ font-size: 11pt;
+ font-weight: bold;
+ background-color: #cdffcd;
+}
+span.rvts160
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #002060;
+}
+span.rvts161
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #c00000;
+}
+span.rvts162
+{
+ font-size: 11pt;
+ font-weight: bold;
+ text-decoration: underline;
+}
+span.rvts163
+{
+ font-size: 12pt;
+ font-style: italic;
+ font-weight: bold;
+ text-decoration: underline;
+}
+span.rvts164
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #1f497d;
+}
+span.rvts165
+{
+ font-size: 14pt;
+ font-style: italic;
+ font-weight: bold;
+ color: #c00000;
+}
+span.rvts166
+{
+ font-size: 11pt;
+ font-style: italic;
+ font-weight: bold;
+ color: #0000ff;
+}
+a.rvts167, span.rvts167
+{
+ font-size: 11pt;
+ font-style: italic;
+ font-weight: bold;
+ color: #254162;
+ text-decoration: none;
+}
+span.rvts168
+{
+ font-size: 11pt;
+ font-style: italic;
+ font-weight: bold;
+ color: #254162;
+}
+a.rvts169, span.rvts169
+{
+ font-size: 11pt;
+ font-style: italic;
+ font-weight: bold;
+ color: #254162;
+ text-decoration: none;
+}
+span.rvts170
+{
+ font-size: 11pt;
+ color: #254162;
+}
+span.rvts171
+{
+ font-size: 12pt;
+}
+a.rvts172, span.rvts172
+{
+ font-size: 12pt;
+ font-weight: bold;
+ color: #254162;
+ text-decoration: none;
+}
+span.rvts173
+{
+ font-size: 11pt;
+ color: #17385f;
+}
+span.rvts174
+{
+ background-color: #ffff00;
+}
+span.rvts175
+{
+ font-style: italic;
+ font-weight: bold;
+ background-color: #ffff00;
+}
+a.rvts176, span.rvts176
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #0000ff;
+ text-decoration: none;
+}
+span.rvts177
+{
+ font-size: 8pt;
+}
+span.rvts178
+{
+ font-size: 12pt;
+}
+span.rvts179
+{
+ font-size: 12pt;
+ font-style: italic;
+ font-weight: bold;
+ background-color: #ccffcc;
+}
+span.rvts180
+{
+ font-weight: bold;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts181
+{
+ color: #0000ff;
+}
+span.rvts182
+{
+ color: #00b0f0;
+}
+span.rvts183
+{
+ font-size: 8pt;
+ font-weight: bold;
+}
+span.rvts184
+{
+ font-size: 12pt;
+ font-style: italic;
+ font-weight: bold;
+ text-transform: uppercase;
+}
+a.rvts185, span.rvts185
+{
+ font-size: 11pt;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts186
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #0000ff;
+}
+a.rvts187, span.rvts187
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #0000ff;
+ text-decoration: underline;
+}
+a.rvts188, span.rvts188
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #0f2640;
+ text-decoration: none;
+}
+span.rvts189
+{
+ font-size: 11pt;
+}
+span.rvts190
+{
+ font-size: 11pt;
+ font-style: italic;
+ text-decoration: underline;
+}
+span.rvts191
+{
+ font-size: 11pt;
+ color: #000000;
+}
+span.rvts192
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #ffffff;
+ background-color: #00b050;
+}
+span.rvts193
+{
+ font-size: 11pt;
+ font-family: 'Arial Unicode MS', 'Arial', 'Helvetica', sans-serif;
+ font-weight: bold;
+}
+span.rvts194
+{
+ font-size: 11pt;
+ background-color: #ffff00;
+}
+span.rvts195
+{
+ font-size: 11pt;
+ color: #ff0000;
+}
+a.rvts196, span.rvts196
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #17385f;
+ text-decoration: none;
+}
+a.rvts197, span.rvts197
+{
+ font-size: 11pt;
+ font-weight: bold;
+ text-decoration: none;
+}
+span.rvts198
+{
+ font-size: 11pt;
+ font-style: italic;
+ background-color: #cdffcd;
+}
+span.rvts199
+{
+ font-size: 11pt;
+ background-color: #cdffcd;
+}
+a.rvts200, span.rvts200
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #254162;
+ text-decoration: none;
+}
+span.rvts201
+{
+ font-size: 11pt;
+ background-color: #00ffff;
+}
+span.rvts202
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #c00000;
+}
+span.rvts203
+{
+ font-size: 11pt;
+ color: #000000;
+}
+a.rvts204, span.rvts204
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #3366ff;
+ text-decoration: none;
+}
+span.rvts205
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #0f2640;
+}
+span.rvts206
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #254162;
+}
+span.rvts207
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #000000;
+}
+span.rvts208
+{
+ font-family: 'Times';
+}
+span.rvts209
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts210
+{
+ font-size: 11pt;
+ font-style: italic;
+ font-weight: bold;
+ text-decoration: underline;
+}
+a.rvts211, span.rvts211
+{
+ font-size: 11pt;
+ color: #0000ff;
+ text-decoration: none;
+}
+a.rvts212, span.rvts212
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #1f497d;
+ text-decoration: none;
+}
+span.rvts213
+{
+ font-size: 11pt;
+ font-family: 'Calibri';
+ font-weight: bold;
+}
+span.rvts214
+{
+ font-size: 11pt;
+ color: #c00000;
+}
+span.rvts215
+{
+ font-size: 9pt;
+ font-family: 'Calibri';
+}
+a.rvts216, span.rvts216
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #0000ff;
+ text-decoration: none;
+}
+span.rvts217
+{
+ font-size: 11pt;
+ font-style: italic;
+ color: #0000ff;
+}
+span.rvts218
+{
+ font-size: 11pt;
+ font-style: italic;
+ color: #0000ff;
+ text-decoration: underline;
+}
+span.rvts219
+{
+ font-size: 11pt;
+ font-style: italic;
+ font-weight: bold;
+ color: #0000ff;
+}
+a.rvts220, span.rvts220
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #002060;
+ text-decoration: none;
+}
+span.rvts221
+{
+ font-size: 12pt;
+}
+span.rvts222
+{
+ font-size: 11pt;
+ color: #000000;
+ text-decoration: underline;
+}
+span.rvts223
+{
+ font-size: 11pt;
+ font-family: 'Lucida Grande';
+ color: #000000;
+}
+span.rvts224
+{
+ font-size: 11pt;
+ font-weight: bold;
+ background-color: #cdffcd;
+}
+span.rvts225
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #002060;
+}
+span.rvts226
+{
+ font-size: 11pt;
+ font-weight: bold;
+ color: #1f497d;
+}
+span.rvts227
+{
+ font-size: 11pt;
+ font-style: italic;
+ font-weight: bold;
+ color: #254162;
+}
+span.rvts228
+{
+ font-size: 11pt;
+ color: #254162;
+}
+span.rvts229
+{
+ font-size: 11pt;
+ color: #17385f;
+}
+/* ========== Para Styles ========== */
+p,ul,ol /* Paragraph Style */
+{
+ text-align: left;
+ text-indent: 0px;
+ padding: 0px 0px 0px 0px;
+ margin: 0px 0px 0px 0px;
+}
+.rvps1 /* Centered */
+{
+ text-align: center;
+}
+.rvps2
+{
+}
+.rvps3
+{
+ text-align: center;
+}
+.rvps4 /* Paragraph Style */
+{
+ text-align: center;
+ border-color: #c0c0c0;
+ border-style: solid;
+ border-width: 1px;
+ border-right: none;
+ border-left: none;
+ padding: 2px 0px 2px 0px;
+ margin: 7px 0px 7px 0px;
+}
+.rvps5
+{
+ text-align: left;
+ text-indent: 0px;
+ line-height: 1.10;
+ break-after: avoid;
+ background: #ffffff;
+ padding: 0px 0px 0px 0px;
+ margin: 16px 0px 4px 0px;
+}
+.rvps6
+{
+ background: #ffffff;
+}
+.rvps7
+{
+ text-align: left;
+ text-indent: 0px;
+ line-height: 1.10;
+ break-after: avoid;
+ background: #ffffff;
+ padding: 0px 0px 0px 0px;
+ margin: 16px 0px 4px 0px;
+}
+.rvps8
+{
+ background: #ffffff;
+ margin: 16px 0px 0px 0px;
+}
+.rvps9
+{
+ background: #ffffff;
+ margin: 0px 0px 0px 24px;
+}
+.rvps10
+{
+ text-align: left;
+ text-indent: 0px;
+ break-after: avoid;
+ padding: 0px 0px 0px 0px;
+ margin: 16px 0px 4px 0px;
+}
+.rvps11
+{
+}
+.rvps12
+{
+ text-align: center;
+ margin: 16px 0px 16px 0px;
+}
+.rvps13
+{
+ margin: 3px 0px 3px 0px;
+}
+.rvps14
+{
+ text-align: left;
+ text-indent: 0px;
+ break-after: avoid;
+ padding: 0px 0px 0px 0px;
+ margin: 16px 0px 4px 0px;
+}
+.rvps15
+{
+}
+.rvps16
+{
+}
+.rvps17
+{
+ break-inside: avoid;
+ border-color: #000000;
+ border-style: solid;
+ border-width: 1px;
+ padding: 1px 5px 1px 5px;
+}
+.rvps18
+{
+ text-indent: -12px;
+ padding: 0px 0px 0px 12px;
+ margin: 0px 0px 0px 1px;
+}
+.rvps19
+{
+ margin: 0px 0px 0px 6px;
+}
+.rvps20
+{
+ margin: 0px 0px 0px 49px;
+}
+.rvps21
+{
+ margin: 0px 0px 0px 7px;
+}
+.rvps22
+{
+ margin: 0px 0px 0px 48px;
+}
+.rvps23
+{
+ text-align: justify;
+ text-justify: inter-word;
+ text-align-last: auto;
+}
+.rvps24
+{
+ text-align: left;
+ text-indent: 0px;
+ break-after: avoid;
+ padding: 0px 0px 0px 0px;
+ margin: 16px 0px 4px 0px;
+}
+.rvps25
+{
+}
+.rvps26
+{
+ margin: 0px 0px 0px 24px;
+}
+.rvps27
+{
+ text-indent: -24px;
+ padding: 0px 0px 0px 24px;
+}
+.rvps28
+{
+}
+.rvps29
+{
+ break-after: avoid;
+}
+.rvps30
+{
+ margin: 8px 0px 0px 0px;
+}
+.rvps31
+{
+ break-after: avoid;
+}
+.rvps32
+{
+ margin: 0px 0px 0px 31px;
+}
+.rvps33
+{
+}
+.rvps34
+{
+ text-indent: -24px;
+ padding: 0px 0px 0px 24px;
+}
+.rvps35
+{
+ margin: 0px 0px 0px 72px;
+}
+.rvps36
+{
+}
+.rvps37
+{
+ text-indent: -24px;
+ padding: 0px 0px 0px 24px;
+ margin: 0px 0px 0px 72px;
+}
+.rvps38
+{
+ margin: 0px 0px 0px 96px;
+}
+.rvps39
+{
+}
+.rvps40
+{
+ break-inside: avoid;
+ border-color: #000000;
+ border-style: solid;
+ border-width: 1px;
+ padding: 1px 0px 1px 5px;
+}
+.rvps41
+{
+ break-inside: avoid;
+ break-after: avoid;
+}
+.rvps42
+{
+ text-align: left;
+ text-indent: 0px;
+ break-after: avoid;
+ padding: 0px 0px 0px 0px;
+ margin: 0px 0px 4px 0px;
+}
+.rvps43
+{
+ margin: 0px 0px 0px 24px;
+}
+.rvps44
+{
+}
+.rvps45
+{
+ text-align: left;
+ text-indent: 0px;
+ break-after: avoid;
+ padding: 0px 0px 0px 0px;
+ margin: 16px 0px 4px 0px;
+}
+.rvps46
+{
+ margin: 0px 0px 8px 0px;
+}
+.rvps47
+{
+ margin: 0px 0px 8px 0px;
+}
+.rvps48
+{
+ margin: 0px 0px 0px 73px;
+}
+.rvps49
+{
+}
+.rvps50
+{
+ margin: 0px 0px 5px 0px;
+}
+.rvps51
+{
+ margin: 0px 0px 0px 40px;
+}
+.rvps52
+{
+ margin: 8px 0px 0px 0px;
+}
+.rvps53
+{
+ text-align: left;
+ text-indent: 0px;
+ break-after: avoid;
+ padding: 0px 0px 0px 0px;
+ margin: 13px 0px 4px 0px;
+}
+.rvps54
+{
+ text-indent: -24px;
+ padding: 0px 0px 0px 24px;
+ margin: 8px 0px 0px 0px;
+}
+.rvps55
+{
+ margin: 0px 0px 0px 48px;
+}
+.rvps56
+{
+ margin: 0px 0px 0px 120px;
+}
+.rvps57
+{
+ margin: 0px 0px 0px 24px;
+}
+.rvps58
+{
+}
+.rvps59
+{
+ text-align: center;
+}
+.rvps60
+{
+ margin: 5px 0px 0px 24px;
+}
+.rvps61
+{
+ margin: 0px 0px 0px 30px;
+}
+.rvps62
+{
+ text-indent: 48px;
+ margin: 0px 0px 0px 96px;
+}
+.rvps63
+{
+}
+.rvps64
+{
+ text-align: left;
+ text-indent: 0px;
+ padding: 0px 0px 0px 0px;
+ margin: 8px 0px 4px 0px;
+}
+.rvps65
+{
+ text-align: left;
+ text-indent: 0px;
+ break-after: avoid;
+ padding: 0px 0px 0px 0px;
+ margin: 0px 0px 0px 0px;
+}
+/* ========== Lists ========== */
+.list0 {text-indent: 0px; padding: 0; margin: 0 0 0 24px; list-style-position: outside; list-style-type: disc;}
+.list1 {text-indent: 0px; padding: 0; margin: 0 0 0 72px; list-style-position: outside; list-style-type: disc;}
+.list2 {text-indent: 0px; padding: 0; margin: 0 0 0 24px; list-style-position: outside; list-style-type: ' ';}
+.list3 {text-indent: 0px; padding: 0; margin: 0 0 0 0px; list-style-position: outside; list-style-type: ' ';}
+.list4 {text-indent: 0px; padding: 0; margin: 0 0 0 48px; list-style-position: outside;}
+.list5 {text-indent: 0px; padding: 0; margin: 0 0 0 24px; list-style-position: outside;}
+.list6 {text-indent: 0px; padding: 0; margin: 0 0 0 24px; list-style-position: outside; list-style-type: lower-alpha;}
+.list7 {text-indent: 0px; padding: 0; margin: 0 0 0 48px; list-style-position: outside; list-style-type: disc;}
+.list8 {text-indent: 0px; padding: 0; margin: 0 0 0 0px; list-style-position: outside;}
+.list9 {text-indent: 0px; padding: 0; margin: 0 0 0 48px; list-style-position: outside; list-style-type: circle;}
+.list10 {text-indent: 0px; padding: 0; margin: 0 0 0 48px; list-style-position: outside; list-style-type: square;}
+.list11 {text-indent: 0px; padding: 0; margin: 0 0 0 96px; list-style-position: outside; list-style-type: circle;}
+.list12 {text-indent: 0px; padding: 0; margin: 0 0 0 -24px; list-style-position: outside;}
+.list13 {text-indent: 0px; padding: 0; margin: 0 0 0 0px; list-style-position: outside; list-style-type: circle;}
+.list14 {text-indent: 0px; padding: 0; margin: 0 0 0 96px; list-style-position: outside; list-style-type: '🟃 ';}
+.list15 {text-indent: 0px; padding: 0; margin: 0 0 0 90px; list-style-position: inside;}
+.list16 {text-indent: 0px; padding: 0; margin: 0 0 0 -90px; list-style-position: inside; list-style-type: ' ';}
+.list17 {text-indent: 0px; padding: 0; margin: 0 0 0 -24px; list-style-position: inside; list-style-type: ' ';}
+.list18 {text-indent: 0px; padding: 0; margin: 0 0 0 0px; list-style-position: inside; list-style-type: ' ';}
+.list19 {text-indent: 0px; padding: 0; margin: 0 0 0 110px; list-style-position: outside;}
+.list20 {text-indent: 0px; padding: 0; margin: 0 0 0 -38px; list-style-position: outside;}
+.list21 {text-indent: 0px; padding: 0; margin: 0 0 0 24px; list-style-position: outside; list-style-type: circle;}
+.list22 {text-indent: 0px; padding: 0; margin: 0 0 0 24px; list-style-position: outside; list-style-type: square;}
+.list23 {text-indent: 0px; padding: 0; margin: 0 0 0 6px; list-style-position: outside; list-style-type: circle;}
+.list24 {text-indent: 0px; padding: 0; margin: 0 0 0 90px; list-style-position: outside; list-style-type: disc;}
+.list25 {text-indent: 0px; padding: 0; margin: 0 0 0 72px; list-style-position: outside;}
+.list26 {text-indent: 0px; padding: 0; margin: 0 0 0 0px; list-style-position: outside; list-style-type: disc;}
+.list27 {text-indent: 0px; padding: 0; margin: 0 0 0 96px; list-style-position: outside; list-style-type: disc;}
+.list28 {text-indent: 0px; padding: 0; margin: 0 0 0 72px; list-style-position: outside; list-style-type: square;}
+.list29 {text-indent: 0px; padding: 0; margin: 0 0 0 0px; list-style-position: outside; list-style-type: square;}
+.list30 {text-indent: 0px; padding: 0; margin: 0 0 0 48px; list-style-position: outside; list-style-type: '🞏 ';}
+.list31 {text-indent: 0px; padding: 0; margin: 0 0 0 54px; list-style-position: outside; list-style-type: disc;}
+.list32 {text-indent: 0px; padding: 0; margin: 0 0 0 18px; list-style-position: outside;}
+.list33 {text-indent: 0px; padding: 0; margin: 0 0 0 72px; list-style-position: outside; list-style-type: circle;}
+.list34 {text-indent: 0px; padding: 0; margin: 0 0 0 48px; list-style-position: inside; list-style-type: disc;}
+.list35 {text-indent: 0px; padding: 0; margin: 0 0 0 78px; list-style-position: outside; list-style-type: circle;}
+.list36 {text-indent: 0px; padding: 0; margin: 0 0 0 -6px; list-style-position: outside;}
+.list37 {text-indent: 0px; padding: 0; margin: 0 0 0 62px; list-style-position: outside;}
+.list38 {text-indent: 0px; padding: 0; margin: 0 0 0 -24px; list-style-position: outside; list-style-type: circle;}
+.list39 {text-indent: 0px; padding: 0; margin: 0 0 0 120px; list-style-position: outside; list-style-type: disc;}
+.list40 {text-indent: 0px; padding: 0; margin: 0 0 0 24px; list-style-position: outside; list-style-type: '🟃 ';}
+.list41 {text-indent: 0px; padding: 0; margin: 0 0 0 96px; list-style-position: outside; list-style-type: square;}
+.list42 {text-indent: 0px; padding: 0; margin: 0 0 0 24px; list-style-position: outside; list-style-type: 'ο ';}
+.list43 {text-indent: 0px; padding: 0; margin: 0 0 0 120px; list-style-position: outside;}
+.list44 {text-indent: 0px; padding: 0; margin: 0 0 0 48px; list-style-position: outside; list-style-type: '⮚ ';}
+.list45 {text-indent: 0px; padding: 0; margin: 0 0 0 96px; list-style-position: outside;}
+.list46 {text-indent: 0px; padding: 0; margin: 0 0 0 48px; list-style-position: outside; list-style-type: lower-alpha;}
+.list47 {text-indent: 0px; padding: 0; margin: 0 0 0 48px; list-style-position: outside; list-style-type: lower-roman;}
+.list48 {text-indent: 0px; padding: 0; margin: 0 0 0 49px; list-style-position: outside; list-style-type: disc;}
+.list49 {text-indent: 0px; padding: 0; margin: 0 0 0 120px; list-style-position: outside; list-style-type: lower-alpha;}
+.list50 {text-indent: 0px; padding: 0; margin: 0 0 0 24px; list-style-position: outside; list-style-type: '🢭 ';}
+.list51 {text-indent: 0px; padding: 0; margin: 0 0 0 72px; list-style-position: outside; list-style-type: lower-alpha;}
+li.noindent { margin-left: 0; padding-left: 0; }
